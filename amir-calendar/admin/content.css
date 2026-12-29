@@ -1,0 +1,32 @@
+/* بطاقتا القصة والاستفتاء في المجلة (content.js). يستعملهما البرنامج ومعاينة صفحة الإدارة */
+.ctc{margin-top:12px;padding:15px 17px 16px;border-radius:var(--r-lg);border-inline-start:6px solid var(--c);background:linear-gradient(155deg,color-mix(in srgb,var(--c) 13%,var(--card)),var(--card) 60%);
+ box-shadow:0 14px 28px -18px var(--c),0 0 0 1px color-mix(in srgb,var(--c) 18%,transparent)}
+.ctc h3{display:flex;align-items:center;gap:9px;margin:0 0 6px;font-family:var(--font-display);font-size:var(--fs-2xl);font-weight:var(--fw-bold);line-height:1.4;color:color-mix(in srgb,var(--c) 60%,var(--ink))}
+.ctc h3 svg{flex:none;width:22px;height:22px;margin:0}
+.ctc h4{margin:0 0 6px;font-family:var(--font-display);font-size:var(--fs-3xl);font-weight:var(--fw-bold);line-height:1.6;color:var(--ink);text-wrap:balance}
+.ctx,.ctq,.cta{font-family:var(--font-read);font-size:calc(19px*var(--fz,1));line-height:2;white-space:pre-line;overflow-wrap:break-word}
+.ctx{text-align:justify}
+.ctx.cut{max-height:calc(5*2*19px*var(--fz,1));overflow:hidden;-webkit-mask:linear-gradient(#000 55%,transparent);mask:linear-gradient(#000 55%,transparent)}
+.ctmore{display:block;min-height:44px;margin:4px auto 0;padding:0 22px;border:0;border-radius:var(--r-pill);font-family:var(--font-ui);font-size:var(--fs-base);font-weight:var(--fw-semi);color:color-mix(in srgb,var(--c) 70%,var(--ink));background:color-mix(in srgb,var(--c) 13%,var(--card));cursor:pointer}
+.ctq{padding:10px 14px 12px;border-radius:var(--r-md);background:color-mix(in srgb,var(--c) 11%,var(--card))}
+.cta{padding:12px 14px 0}
+.ctq b,.cta b{display:block;font-family:var(--font-ui);font-size:var(--fs-sm);font-weight:var(--fw-semi);line-height:1.7;color:color-mix(in srgb,var(--c) 75%,var(--ink))}
+.ctsrc{display:inline-block;margin-top:12px;padding:5px 14px;border-radius:var(--r-pill);font-family:var(--font-ui);font-size:var(--fs-sm);font-weight:var(--fw-med);color:color-mix(in srgb,var(--c) 70%,var(--ink));background:color-mix(in srgb,var(--c) 11%,var(--card));box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--c) 25%,transparent)}
+/* سهما بقية نصوص اليوم */
+.ctnav{display:flex;align-items:center;justify-content:center;gap:12px;margin-top:10px;font-family:var(--font-ui);font-size:var(--fs-sm);color:var(--muted)}
+.ctnav button{display:grid;place-items:center;width:44px;height:44px;padding:0;border:0;border-radius:50%;cursor:pointer;color:color-mix(in srgb,var(--c) 70%,var(--ink));background:color-mix(in srgb,var(--c) 13%,var(--card))}.ctnav svg{width:18px;height:18px;margin:0}
+/* أذانات تُنزَّل */
+.adrow.net .adname{flex:1;min-width:0;overflow-wrap:break-word}.adrow.net .adname small{display:block;font-size:var(--fs-xs);font-weight:400;color:var(--muted)}
+.adplay.addl svg{width:20px;height:20px;margin:auto}.adplay.addl b{font-size:var(--fs-xs)}.addel{display:grid;place-items:center;width:40px;height:40px;padding:0;border:0;background:none;color:var(--muted)}.addel svg{width:20px;height:20px;margin:0}
+.admsg{display:flex;align-items:center;gap:10px;margin-bottom:10px}.admsg span{flex:1}.admsg button{flex:none;width:40px;height:40px;padding:0;border:0;background:none;color:inherit}
+/* مناسبة كاملة (CT.occ): الأقوال تحتها، والمصادر طية */
+.occi+.occi{margin-top:11px;padding-top:11px;border-top:1px dashed color-mix(in srgb,var(--c) 32%,transparent)}
+.occi .occm{display:block;margin-top:3px;font-size:var(--fs-sm);color:var(--muted)}
+.occv{display:grid;gap:5px;margin:9px 0 0;padding:0;list-style:none;font-family:var(--font-ui);font-size:var(--fs-base);line-height:1.7}
+.occv li{padding:5px 12px;border-radius:12px;background:color-mix(in srgb,var(--c) 7%,var(--card))}.occv b{font-weight:var(--fw-semi);color:var(--muted)}
+.occv li.w{background:color-mix(in srgb,#C99A2E 17%,var(--card));box-shadow:inset 0 0 0 1px color-mix(in srgb,#C99A2E 45%,transparent)}.occv li.w b{color:var(--ink)}
+.occs{margin-top:5px;font-family:var(--font-ui);font-size:var(--fs-sm);line-height:1.75}
+.occs summary{display:inline-flex;align-items:center;gap:7px;min-height:44px;cursor:pointer;list-style:none;font-weight:var(--fw-semi);color:color-mix(in srgb,var(--c) 72%,var(--ink))}.occs summary::-webkit-details-marker{display:none}
+.occs summary::after{content:"";width:7px;height:7px;margin-top:-4px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg);transition:transform .18s}.occs[open] summary::after{margin-top:4px;transform:rotate(225deg)}
+.occs>b{display:block;margin-top:6px;font-weight:var(--fw-semi)}.occs>b:first-of-type{margin-top:0}.occs ul{margin:0 0 4px;padding-inline-start:17px;color:var(--muted)}.occs li{overflow-wrap:anywhere}
+@media (prefers-reduced-motion:reduce){.occs summary::after{transition:none}}
